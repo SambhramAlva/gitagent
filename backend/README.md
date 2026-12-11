@@ -1,6 +1,6 @@
-# gitAgent 🤖
+# Sahynex Backend 🤖
 
-AI-powered GitHub issue resolver — **Google ADK + MCP + FastAPI + React**
+FastAPI backend for the Sahynex AI GitHub agent — **Google ADK + Gemini + GitHub MCP + FastAPI**
 
 ---
 
